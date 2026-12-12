@@ -79,3 +79,12 @@ Try entering a message such as:
 ```text
 Congratulations! You have won a cash prize. Claim it now by texting WIN to 12345.
 ```
+
+## Deploy on Streamlit Community Cloud
+
+1. Push this repository to GitHub.
+2. Open https://share.streamlit.io/.
+3. Select **Create app**.
+4. Choose `Rudra845/sms-spam-detection`, set the main file to `app.py`, and deploy.
+
+The repository includes `requirements.txt`, so Streamlit will install `streamlit` and `joblib` automatically.
