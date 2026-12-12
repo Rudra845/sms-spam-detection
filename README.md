@@ -57,7 +57,7 @@ Start Streamlit from the project directory:
 streamlit run app.py
 ```
 or use...
-link = "https://vercel.com/rudra-prakash-s-projects/sms-spam-detection"
+link = "https://sms-spam-detection-fawn.vercel.app/"
 
 Open the local URL displayed in the terminal, enter an SMS message, and click **Detect Message**.
 
