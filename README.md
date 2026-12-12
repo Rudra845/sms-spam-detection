@@ -56,6 +56,8 @@ Start Streamlit from the project directory:
 ```powershell
 streamlit run app.py
 ```
+or use...
+link = "https://vercel.com/rudra-prakash-s-projects/sms-spam-detection"
 
 Open the local URL displayed in the terminal, enter an SMS message, and click **Detect Message**.
 
