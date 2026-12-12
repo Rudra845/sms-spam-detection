@@ -88,3 +88,11 @@ Congratulations! You have won a cash prize. Claim it now by texting WIN to 12345
 4. Choose `Rudra845/sms-spam-detection`, set the main file to `app.py`, and deploy.
 
 The repository includes `requirements.txt`, so Streamlit will install `streamlit` and `joblib` automatically.
+
+## Deploy on Vercel
+
+Vercel uses the FastAPI entry point in `api/index.py`. Keep `app.py` unchanged for local Streamlit use.
+
+1. Import `Rudra845/sms-spam-detection` in Vercel.
+2. Leave the Framework Preset as `Other`.
+3. Deploy the repository without setting a custom build command.
